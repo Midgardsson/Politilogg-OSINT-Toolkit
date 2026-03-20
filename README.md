@@ -1,6 +1,6 @@
 # ⚑ politilogg — Norwegian Police Operational Log
 
-**Real-time Norwegian police incident feed — all 12 districts, keyword filtering, JSON export**
+***Real-time Norwegian police incident feed — all 12 districts, keyword filtering, JSON export***
 
 Part of the [Midgardsson OSINT Kit](https://github.com/Midgardsson). Fetches the Politiloggen Atom feed published by the Norwegian Police (Politiet) and renders it as a structured terminal table. Supports parallel fetching of all districts and optional keyword filtering for geo-intelligence use cases.
 
